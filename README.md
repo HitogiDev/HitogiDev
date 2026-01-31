@@ -6,7 +6,7 @@ I always have ideas for new projects so I'm always cooking something new.
 
 Although I know more than a dozen languages my main stack is react, typescript, tailwind, and mongodb.
 
-I love language learning! Right now I'm learning japanese and developing an immersion tracker for it!
+I love language learning! Right now I'm learning Japanese and developing an immersion tracker for it!
 <!--
 **HitogiDev/HitogiDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
